@@ -1,5 +1,5 @@
 Security Log Analyzer Report
-Total entries: 9
-Failed logins: 6
+Total entries: 10
+Failed logins: 7
 Successful logins: 3
-Alerts: {'192.0.2.10': 4}
+Alerts: {'192.0.2.10': 5}
